@@ -1,0 +1,28 @@
+# Excel (libro original y cualquier otro; tienen datos reales)
+*.xlsx
+*.xlsm
+*.xls
+~$*
+
+# Datos y documentos generados (información personal de los trabajadores)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+Colillas/
+
+# Respaldos .zip y copias de la base
+respaldos/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# PyInstaller (se regeneran con el .spec, que sí se versiona)
+build/
+dist/
+
+# Editor y configuración local
+.vscode/
+.claude/settings.local.json

@@ -1,0 +1,14 @@
+# UI (sin el paquete "PySide6" completo, que arrastra WebEngine; los imports PySide6.* siguen igual)
+PySide6_Essentials==6.12.0
+PySide6_Addons==6.12.0
+PySide6_Pdf==6.12.0.140          # solo para leer el PDF en tests/test_colilla_pdf.py
+shiboken6==6.12.0
+
+# Empaquetado (PyInstaller)
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.10
+altgraph==0.17.5
+packaging==26.3
+setuptools==84.2.1
+pefile==2024.8.26 ; sys_platform == "win32"
+pywin32-ctypes==0.2.3 ; sys_platform == "win32"
