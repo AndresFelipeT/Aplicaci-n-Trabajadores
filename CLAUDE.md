@@ -1,6 +1,6 @@
 # Salarios e Inventario (app de escritorio)
 
-Reemplazo en Python del libro `Salarios_Trabajadores.xlsm` (módulos Pagos e Inventario).
+Reemplazo en Python de un libro de Excel con macros (módulos Pagos e Inventario).
 
 ## Convenciones
 - Python 3.11+, SQLite (`sqlite3` estándar), UI con PySide6. Explicaciones breves y precisas.
